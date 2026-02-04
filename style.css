@@ -1,0 +1,74 @@
+nav ul{
+    background-color: rebeccapurple;
+    display: flex;
+    height: 50px;
+    list-style: none;
+    justify-content: space-evenly;
+    position: fixed;
+    width: 100%;
+    align-items: center;
+    top: 0;
+    margin: 0%;
+}
+nav ul li a {
+    font-size: 30px;
+    color: aliceblue;
+    font-weight: 900;
+    text-decoration: none;
+    transition: all 0.4s ease-in-out;
+}
+nav ul li a:hover{
+    color: rgb(139, 177, 210);
+}
+
+
+#home{
+    height: 800px;
+    width: 100%;
+    background-color: red;
+
+}
+#home h1{
+    position: relative;
+    top: 50%;
+    left: 50%;
+}
+#about{
+    height: 800px;
+    width: 100%;
+    background-color: rgb(12, 119, 180);
+
+}
+#about h1{
+    position: relative;
+    top: 50%;
+    left: 50%;
+}
+#service{
+    height: 800px;
+    width: 100%;
+    background-color: rgb(163, 238, 14);
+
+}
+#service h1{
+    position: relative;
+    top: 50%;
+    left: 50%;
+}
+#contact{
+    height: 800px;
+    width: 100%;
+    background-color: rgb(93, 7, 61);
+
+}
+#contact h1{
+    position: relative;
+    top: 50%;
+    left: 50%;
+}
+
+
+
+html{
+    scroll-behavior: smooth;
+}
